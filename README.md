@@ -19,6 +19,7 @@
 ## 🚀 Projects
 | Project | Description | Tech |
 | --- | --- | --- |
+| **[LoRA for Arabic Sentiment Classification](https://github.com/1DA-1/lora-arabic-sentiment-classification)** | Investigated low-rank adaptation under limited labeled data through five experiments, reducing trainable parameters by **99.82%** while achieving competitive classification performance with extended training. | Python, PyTorch, Hugging Face, PEFT |
 | [**Arabic Sentiment Analyzer**](https://github.com/1DA-1/arabic-sentiment-analyzer) | Fine-tuned MARBERT for Arabic sentiment classification, achieving **83.58% test accuracy** and **0.8248 macro-F1**. Includes a Logistic Regression baseline and interactive Gradio demo. | Python, PyTorch, Hugging Face, Gradio |
 | [LitePost](https://github.com/1DA-1/LitePost) | Twitter-style social app. Users can post, reply in threads, like posts, and edit their profiles. | PHP, Laravel, SQLite |
 
